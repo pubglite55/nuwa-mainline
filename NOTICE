@@ -1,0 +1,3 @@
+nuwa-mainline is a mainline Linux port for Xiaomi 13 Pro (nuwa / SM8550).
+It builds on the upstream Linux kernel (GPL-2.0) and related open-source projects; kernel sources retain their original licenses and copyright notices.
+Original code in this repository is licensed under the MIT License (see LICENSE), unless a file states otherwise.
